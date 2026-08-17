@@ -1,0 +1,17 @@
+{
+  "number": 565,
+  "name": "roadmap-risk-simulator",
+  "title": "Roadmap Risk Simulator",
+  "niche": "roadmap dependency risk tracking",
+  "target_user": "product managers",
+  "primary_skill": "Graph visualization",
+  "secondary_skills": "Simulator, validation, documentation, privacy-aware sample data",
+  "stack": "web",
+  "kind": "web",
+  "workflow": "compare scenarios under explicit assumptions for roadmap dependency risk tracking.",
+  "input_data": "scenario parameters",
+  "expected_output": "scenario table and chart",
+  "uniqueness": "Domain roadmap-risk addresses roadmap dependency risk tracking; workflow simulator uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 57,
+  "workflow_index": 5
+}
